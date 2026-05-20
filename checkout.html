@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1 class="logo">ShopEase</h1>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart 🛒</a></li>
+        </ul>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+
+        <div class="checkout-box">
+
+            <h2>Checkout</h2>
+
+            <form id="checkout-form">
+
+                <input type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required>
+
+                <input type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required>
+
+                <input type="text"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required>
+
+                <textarea
+                    id="address"
+                    placeholder="Delivery Address"
+                    required>
+                </textarea>
+
+                <h3 id="checkout-total">
+                    Total: ₹0
+                </h3>
+
+                <button type="submit">
+                    Place Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
